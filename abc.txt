@@ -1,0 +1,2 @@
+This file is used to tranfer copy from main user to container by making new docker image
+
